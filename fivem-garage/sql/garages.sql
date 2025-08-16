@@ -56,7 +56,10 @@ CREATE INDEX idx_plate_lookup ON player_vehicles (plate, state);
 CREATE INDEX idx_garage_vehicles ON player_vehicles (garage, state);
 
 -- Sample data for testing (optional)
--- INSERT INTO `player_vehicles` (`license`, `citizenid`, `vehicle`, `hash`, `plate`, `garage`, `fuel`, `engine`, `body`, `state`) VALUES
--- ('license:1234567890abcdef', 'ABC12345', 'adder', '3078201489', 'TEST001', 'legion_garage', 85, 950.5, 980.2, 1),
--- ('license:1234567890abcdef', 'ABC12345', 'zentorno', '2045593551', 'TEST002', 'legion_garage', 92, 1000.0, 1000.0, 1),
--- ('license:1234567890abcdef', 'ABC12345', 'insurgent', '2434067162', 'TEST003', 'sandy_garage', 78, 800.3, 750.8, 1);
+INSERT INTO `player_vehicles` (`license`, `citizenid`, `vehicle`, `hash`, `plate`, `garage`, `fuel`, `engine`, `body`, `state`) VALUES
+('license:1234567890abcdef', 'ABC12345', 'police', '2046537925', 'POL001', 'police_garage', 85, 950.5, 980.2, 1),
+('license:1234567890abcdef', 'ABC12345', 'ambulance', '1171614426', 'AMB001', 'ambulance_garage', 92, 1000.0, 1000.0, 1),
+('license:1234567890abcdef', 'ABC12345', 'towtruck', '2971866336', 'MECH01', 'mechanic_garage', 78, 850.2, 920.1, 1),
+('license:1234567890abcdef', 'ABC12345', 'zentorno', '2045593551', 'IMP001', 'police_impound', 45, 650.3, 750.8, 2),
+('license:1234567890abcdef', 'ABC12345', 'adder', '3078201489', 'CIV123', 'legion_garage', 68, 820.7, 945.3, 1)
+ON DUPLICATE KEY UPDATE plate = plate;
