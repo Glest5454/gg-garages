@@ -74,28 +74,41 @@ yarn start
 
 ## ⚙️ Konfigürasyon
 
-### config.lua Ayarları
+### Yeni Config Özellikleri
 
 ```lua
--- Garaj Konumları
-Config.Garages = {
-    ['legion_garage'] = {
-        name = 'Legion Square Garage',
-        coords = vector3(215.9499, -809.698, 30.731),
-        spawn = vector4(229.700, -800.1149, 30.5616, 157.87),
-        camera = vector3(235.0, -805.0, 35.0),
-        type = 'public',
-        maxSlots = 10,
-        price = 100
+-- Meslek Garajları
+Config.JobGarages = {
+    ['police_garage'] = {
+        name = 'Police Department Garage',
+        coords = vector3(454.6, -1017.4, 28.4),
+        spawn = vector4(438.4, -1018.3, 27.7, 90.0),
+        camera = vector3(445.0, -1010.0, 35.0),
+        previewCoords = vector4(448.2, -1014.8, 27.7, 180.0), -- PREVIEW KOORDİNATLARI
+        job = 'police',
+        type = 'job'
     }
 }
 
--- UI Ayarları
-Config.UI = {
-    openKey = 38, -- E tuşu
-    blurIntensity = 15,
-    animationSpeed = 300,
-    previewTime = 10000 -- 10 saniye
+-- Impound Ayarları  
+Config.Impound = {
+    enabled = true,
+    impoundMoney = true, -- Para karşılığı geri alma
+    defaultPrice = 500,
+    priceMultiplier = {
+        ['super'] = 3.0,
+        ['sports'] = 2.0,
+        ['emergency'] = 0.5
+    }
+}
+
+-- Preview Ayarları
+Config.Preview = {
+    enabled = true,
+    autoRotate = true,
+    rotationSpeed = 0.5,
+    cameraDistance = 8.0,
+    maxPreviewTime = 30000 -- 30 saniye max
 }
 ```
 
