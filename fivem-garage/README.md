@@ -101,15 +101,23 @@ Config.UI = {
 
 ## 🎮 Kullanım
 
-### Oyuncu Komutları
+### 👮‍♂️ Polis İçin
+- **Araç Spawn**: E tuşu ile polis garajını açın
+- **İmpound**: `/impoundvehicle [plaka] [sebep]` komutu
+- **İmpound Erişimi**: Polis impound lot'una erişim
+
+### 🚑 Sağlık Personeli İçin  
+- **Ambulans Garajı**: E tuşu ile ambulans garajını açın
+- **Emergency Araçlar**: Ambulans ve itfaiye araçları
+
+### 🔧 Tamirci İçin
+- **Tamirci Garajı**: E tuşu ile tamirci garajını açın  
+- **Çekici Araçları**: Towtruck ve flatbed araçları
+
+### 👤 Oyuncular İçin
 - **E Tuşu**: Garaj açma (garaj yakınındayken)
 - **/storecar**: Aracı garaja koyma
-
-### Admin Komutları
-```lua
-/addvehicle [playerid] [vehiclename]
--- Örnek: /addvehicle 1 adder
-```
+- **Preview**: Göz ikonuna tıklayarak araç önizlemesi
 
 ## 🔗 API Referansı
 
