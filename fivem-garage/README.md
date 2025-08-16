@@ -1,29 +1,27 @@
-# 🚗 Modern FiveM Garage System
-**Samsung One UI 7 Inspired Design**
+# 🚗 Profesyonel FiveM Garaj Sistemi
+**Mesleklere Özel & Impound Desteği | Modern UI Tasarımı**
 
-Bu modern FiveM garaj sistemi, Samsung One UI 7 tasarım anlayışından ilham alınarak geliştirilmiş, profesyonel ve kullanıcı dostu bir çözümdür.
+Bu profesyonel FiveM garaj sistemi, mesleklere özel garajlar, impound sistemi ve preview özelliklerini destekleyen, kullanıcı dostu bir çözümdür.
 
-## ✨ Özellikler
+## ✨ Yeni Özellikler
 
-### 🎨 UI/UX
-- **Samsung One UI 7 Tasarımı**: Modern, şık ve sade görünüm
-- **Glassmorphism Efektleri**: Saydamlık ve blur efektleri
-- **Responsive Tasarım**: Tüm ekran boyutlarına uyumlu
-- **Smooth Animasyonlar**: Yumuşak geçişler ve hover efektleri
-- **Dark Mode**: Göz yormayan karanlık tema
+### 🚔 **Mesleklere Özel Garajlar**
+- **Polis Garajı**: Polis araçları için özel garaj
+- **Ambulans Garajı**: Sağlık personeli araçları
+- **Tamirci Garajı**: Çekici ve servis araçları
+- **Job Kontrolü**: Sadece ilgili meslek çalışanları erişebilir
 
-### 🚙 Araç Yönetimi
-- **Araç Listeleme**: Tüm araçlarınızı tek ekranda görün
-- **Filtreleme**: Kategori ve arama ile hızlı filtreleme
-- **Araç Preview**: FiveM camera native ile araç önizleme
-- **Durumsal Bilgiler**: Yakıt, motor, hasar bilgileri
-- **Gerçek Zamanlı Güncelleme**: Anlık durum güncellemeleri
+### 🔒 **Impound Sistemi** 
+- **Para Karşılığı Geri Alma**: Config'de `impoundMoney` true ise ücret alınır
+- **Impound Bilgileri**: Sebep, polis memuru, tarih/saat
+- **Otomatik Fiyatlandırma**: Araç kategorisine göre fiyat hesaplaması
+- **Polis Komutları**: `/impoundvehicle [plaka] [sebep]`
 
-### 🔧 Teknik Özellikler
-- **oxmysql**: Yüksek performanslı SQL entegrasyonu
-- **QBCore Uyumlu**: QBCore framework desteği
-- **qb-target**: Modern target sistem entegrasyonu
-- **Configurable**: Esnek config.lua ayarları
+### 🎥 **Gelişmiş Preview Sistemi**
+- **Özel Preview Koordinatları**: Her garaj için ayrı preview alanı
+- **Camera Kontrolü**: Config'de belirlenen camera pozisyonları
+- **Auto-Rotate**: Otomatik dönen kamera sistemi
+- **FiveM Native Entegrasyonu**: Gerçek FiveM camera sistemi
 
 ## 📁 Dosya Yapısı
 
