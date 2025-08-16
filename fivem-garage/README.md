@@ -214,6 +214,18 @@ cd web && npm run build
 
 ## 🔄 Güncellemeler
 
+### v2.0.0 - Advanced Features Update
+- ✅ **Modal Container UI**: Centered, responsive, modern container design
+- ✅ **Vehicle Transfer System**: Transfer between compatible garages
+- ✅ **Vehicle Sharing System**: Share vehicles with other players
+- ✅ **Multi-Type Support**: Cars, boats, planes, helicopters
+- ✅ **Gang Garages**: Ballas, Vagos and custom gang garages
+- ✅ **Enhanced Statistics**: Advanced tracking and analytics
+- ✅ **Backup System**: Auto-backup and maintenance
+- ✅ **Security Features**: Anti-duplication, rate limiting
+- ✅ **Tabbed Interface**: Vehicles, Statistics, Management tabs
+- ✅ **Advanced Config**: 300+ configuration options
+
 ### v1.0.0
 - ✅ Samsung One UI 7 tasarımı
 - ✅ oxmysql entegrasyonu
