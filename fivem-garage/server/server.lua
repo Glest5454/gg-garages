@@ -1,7 +1,11 @@
--- Modern FiveM Garage System - Server
--- Professional Job & Impound System
+-- Advanced FiveM Garage System - Server
+-- Professional Multi-Feature Garage Management System
+-- Version 2.0.0 - JG Advanced Garages Style
 
 local QBCore = exports['qb-core']:GetCoreObject()
+local sharedVehicles = {} -- Vehicle sharing system
+local transferQueue = {} -- Vehicle transfer queue
+local garageStats = {} -- Garage statistics
 
 -- Initialize Database
 CreateThread(function()
